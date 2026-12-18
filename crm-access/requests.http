@@ -1,0 +1,20 @@
+@base = http://127.0.0.1:5082
+
+### Anonymous request
+GET {{base}}/contacts
+
+### Only Cedar Studio
+GET {{base}}/contacts
+X-Demo-User: north-agent
+
+### Both north contacts
+GET {{base}}/contacts
+X-Demo-User: north-manager
+
+### Cross-tenant access returns 404
+GET {{base}}/contacts/3
+X-Demo-User: north-manager
+
+### Same owner ID, different tenant
+GET {{base}}/contacts/3
+X-Demo-User: south-agent
