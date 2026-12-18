@@ -1,0 +1,20 @@
+@base = http://127.0.0.1:5081
+@id = 301fed7b-25a7-40aa-b9f1-4c326fb4c382
+
+### First request returns 201. Repeat for 200.
+POST {{base}}/events
+Content-Type: application/json
+
+{"eventId":"{{id}}","amountMinor":1250,"currency":"USD"}
+
+### Same ID with different data returns 409
+POST {{base}}/events
+Content-Type: application/json
+
+{"eventId":"{{id}}","amountMinor":1251,"currency":"USD"}
+
+### Original value
+GET {{base}}/events/{{id}}
+
+### One outbox row on a fresh database
+GET {{base}}/outbox
