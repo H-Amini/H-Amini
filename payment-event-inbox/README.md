@@ -12,7 +12,7 @@ Your API must:
 - reject a conflicting reuse of the same event ID,
 - and make sure downstream work is recorded durably.
 
-## What you'll learn
+## What this example shows
 
 - **Idempotency:** how to safely handle repeated requests with the same event ID.
 - **Conflict detection:** when a reused ID carries different business data, return `409 Conflict`.

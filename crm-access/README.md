@@ -9,7 +9,7 @@ If you only check ownership (e.g., "is this Alex's contact?"), one tenant can ac
 
 This example applies the **tenant boundary first**, then checks ownership/manager permissions.
 
-## What you'll learn
+## What this example shows
 
 - **Tenant isolation:** never treat the same entity ID as globally safe across tenants.
 - **Resource-based authorization:** make access decisions on the actual resource (contact), not just the route.

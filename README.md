@@ -10,9 +10,8 @@
 .NET backend developer with 5 years of experience building authentication services, CRM APIs, and cryptocurrency payment features.  
 I work mainly with C#, ASP.NET Core, ABP Framework, IdentityServer4/OpenIddict, SQL Server, and RabbitMQ — with a focus on clean architecture, reliable integrations, and production troubleshooting.
 
-- 📍 Mashhad, Iran
-- 🏢 .NET Backend Developer at SJI (Shokouh Javid Iranian)
-- 💼 Open to collaboration on backend/.NET projects
+- Location: Mashhad, Iran
+- Current role: .NET Backend Developer at SJI (Shokouh Javid Iranian)
 
 ## What I Do
 
@@ -76,5 +75,3 @@ From my portfolio repo:
 - Website: [hossein-amini.com](https://hossein-amini.com)
 - Email: [hoseinamini717@gmail.com](mailto:hoseinamini717@gmail.com)
 
----
-*Building clean, reliable .NET backends for real-world business workflows.*
